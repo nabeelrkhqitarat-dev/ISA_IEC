@@ -31,8 +31,10 @@ jobs:
             --output site/index.html
           touch site/.nojekyll
 
-      - name: Configure Pages
+      - name: Configure and enable Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload portal
         uses: actions/upload-pages-artifact@v3
