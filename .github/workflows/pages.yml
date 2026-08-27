@@ -27,8 +27,9 @@ jobs:
         run: |
           mkdir -p site
           curl --fail --location --retry 3 \
-            "https://iec-62443-made-simple.nabeel-rkhqitarat.chatgpt.site/62443-enterprise-learning-portal.html" \
+            "https://iec-62443-made-simple.nabeel-rkhqitarat.chatgpt.site/62443-enterprise-learning-portal.html?sync=${GITHUB_RUN_ID}" \
             --output site/index.html
+          grep -q "COMPLETE SEARCHABLE IC33 GLOSSARY" site/index.html
           touch site/.nojekyll
 
       - name: Configure and enable Pages
