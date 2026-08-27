@@ -4,7 +4,7 @@ Enterprise IC33 risk-assessment learning portal with source-pooled quizzes, orig
 
 ## GitHub Pages
 
-This repository deploys the verified standalone portal automatically through GitHub Actions.
+This repository deploys the verified standalone portal automatically through GitHub Actions. Navigation, quiz selection, answer reveal, glossary filtering, and source-audit links are checked before release.
 
 Published site:
 
