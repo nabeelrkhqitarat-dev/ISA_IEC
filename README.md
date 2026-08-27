@@ -1,0 +1,15 @@
+# ISA/IEC 62443 IC33 Learning Portal
+
+Enterprise IC33 risk-assessment learning portal with source-pooled quizzes, original-source readers, glossary, figures, tables, and assessment references.
+
+## GitHub Pages
+
+This repository deploys the verified standalone portal automatically through GitHub Actions.
+
+The published site will be available at:
+
+https://nabeelrkhqitarat-dev.github.io/ISA_IEC/
+
+## Source notice
+
+Independent educational material. Not affiliated with or endorsed by ISA or IEC. Source excerpts and textbook pages remain subject to their respective rights and are included for the owner's internal study use.
