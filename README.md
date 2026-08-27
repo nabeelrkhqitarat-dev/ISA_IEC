@@ -1,6 +1,6 @@
 # ISA/IEC 62443 IC33 Learning Portal
 
-Enterprise IC33 risk-assessment learning portal with source-pooled quizzes, original-source readers, a navigable source audit, a full searchable glossary, figures, tables, assessment references, and the complete supplied Ahmed master-summary content.
+Enterprise IC33 risk-assessment learning portal with source-pooled quizzes, original-source readers, a navigable source audit, a complete one-page searchable glossary, figures, tables, assessment references, and the complete supplied Ahmed master-summary content.
 
 ## GitHub Pages
 
